@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Python cache
+*.pytest_cache/
+.pytest_cache/
+
+# Coverage
+htmlcov/
+.coverage*
+.cache
+
+# Flask instance and local data
+instance/
+data/*.db
+
+# Explicitly disallow any 'web' directory at repo root
+/web/
+
+# Environment files
+.env
